@@ -16,5 +16,14 @@ You can search through the directories and change the file type filter to find t
 Click OK and the image will load as a preview in the AutoDrawer.
 Click the clear button to clear the current image. (note it sets the image to null but is still in use in program)
 
-[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtouploadclear.gif|alt=octocat]]
-https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtouploadclear.gif
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtouploadclear.gif|alt=octocat]]  
+
+---
+## The Interval Setting
+Your input in the textbox must be an integer, otherwise the interval will be set to 0!
+Each interval unit should theoretically be 100 nanoseconds though that is not realistic since background processes and processing speed add delay to the interval.
+It is important to realize that the shorter the interval, the faster it draws but at the cost of some quality and accuracy. The longer the interval, the slower it draws but with greater quality and accuracy. 1000 (100,000 nanoseconds) is the default recommended interval setting for a balance between speed and quality, though you should tweak it to your liking.
+
+**A short interval of 100 results in a speedy drawing prone to errors and subpar quality**
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtointervalfast.gif|alt=octocat]]
