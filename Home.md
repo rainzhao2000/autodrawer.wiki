@@ -24,6 +24,21 @@ Your input in the textbox must be an integer, otherwise the interval will be set
 Each interval unit should theoretically be 100 nanoseconds though that is not realistic since background processes and processing speed add delay to the interval.  
 It is important to realize that the shorter the interval, the faster it draws but at the cost of some quality and accuracy. The longer the interval, the slower it draws but with greater quality and accuracy. 1000 (100,000 nanoseconds) is the default recommended interval setting for a balance between speed and quality, though you should tweak it to your liking.
 
-**A short interval of 100 results in a speedy drawing prone to errors and subpar quality**
+**A short interval of 100 results in a speedy drawing prone to errors**
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtointervalfast.gif|alt=octocat]]
+
+**A longer interval of 600 results in a slower drawing with better quality and precision**
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtointervalslow.gif|alt=octocat]]
+
+---
+## The Black Threshold Setting
+The black threshold setting follows the RGB values for grayscale from 0-255 where 0 is black and 255 is white.  
+The setting you give will tell the program how gray a pixel should be for it to be considered black in processing.  
+In the example, a 200 setting tells the program that when the image is converted to grayscale, if a pixel's RGB gray value is less than 200, it is considered black. A 200 setting in the example resulted in the loss of detail due to the surrounding shade being considered as black. The change to a 50 setting resulted in the preservation of detail because a stricter setting of 50 for black was implied.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtoblackthresh.gif|alt=octocat]]
+
+---
+## The Transparency Threshold Setting
