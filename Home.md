@@ -36,7 +36,7 @@ It is important to realize that the shorter the interval, the faster it draws bu
 ## The Black Threshold Setting
 The black threshold setting follows the RGB values for grayscale from 0-255 where 0 is black and 255 is white.  
 The setting you give will tell the program how gray a pixel should be for it to be considered black in processing.  
-In the example, a 200 setting tells the program that when the image is converted to grayscale, if a pixel's RGB gray value is less than 200, it is considered black. A 200 setting in the example resulted in the loss of detail due to the surrounding shade being considered as black. The change to a 50 setting resulted in the preservation of detail because a stricter setting of 50 for black was implied.
+In the example, a 200 setting tells the program that if either a pixel's R, G, or B value is less than 200 and it corresponds with the transparency threshold setting, it is considered black. A 200 setting resulted in the loss of detail due to the surrounding shade being considered as black. The change to a 50 setting resulted in the preservation of detail because a stricter setting of 50 for black was implied.
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtoblackthresh.gif|alt=octocat]]
 
@@ -44,3 +44,6 @@ In the example, a 200 setting tells the program that when the image is converted
 ## The Transparency Threshold Setting
 The transparency threshold setting follows the RGBA alpha values for opacity from 0-255 where 0 is transparent and 255 is opaque.  
 The setting you give will tell the program at what opacity a pixel is considered coloured and in return, black in correspondence to the black threshold setting.  
+In the example, a 200 setting tells the program that if a pixel's RGBA alpha value is greater than 200 and it corresponds with the black threshold setting, it is considered black. A 200 setting resulted in the loss of more transparent shades while the change to a 50 settings gave more leeway for more transparent shades to be considered black.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtotransthresh.gif|alt=octocat]]
