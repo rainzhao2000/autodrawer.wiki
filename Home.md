@@ -42,3 +42,5 @@ In the example, a 200 setting tells the program that when the image is converted
 
 ---
 ## The Transparency Threshold Setting
+The transparency threshold setting follows the RGBA alpha values for opacity from 0-255 where 0 is transparent and 255 is opaque.  
+The setting you give will tell the program at what opacity a pixel is considered coloured and in return, black in correspondence to the black threshold setting.  
