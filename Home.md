@@ -56,4 +56,18 @@ The AutoDrawer draws by scanning each pixel and drawing areas around it followin
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/pathguide.jpg|alt=octocat]]
 
-The AutoDrawer comes with three presets of drawing patterns each listing their own path sequence. The presets are horizontal, vertical and diagonal. The diagonal pattern is selected by default because I found it to work the best and fastest.
+The AutoDrawer comes with three presets of drawing patterns each listing their own path sequence and a custom option for custom paths. The presets are horizontal, vertical and diagonal. The diagonal pattern is selected by default because I found it to work the best and fastest.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/drawingpatterns.png|alt=octocat]]
+
+**Here is a demonstration of the horizontal drawing pattern**
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathhorizontal.gif|alt=octocat]]
+
+**Here is a demonstration of the vertical drawing pattern**
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathvertical.gif|alt=octocat]]
+
+**Here is a demonstration of the diagonal drawing pattern**
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathdiagonal.gif|alt=octocat]]
