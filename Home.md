@@ -73,7 +73,23 @@ The AutoDrawer comes with three presets of drawing patterns each listing their o
 [[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathdiagonal.gif|alt=octocat]]
 
 To set a custom path, first click the custom button to open up a tool window.  
-It has an input field for you to enter a sequence of eight integers and a diagram just like the one above to aid you in creating your custom path.
+It has an input field for you to enter a sequence of eight integers and a diagram just like the representation above to aid you in creating your custom path.
 Once done, just click enter and your custom path will be set until changed again.
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathcustom.gif|alt=octocat]]
+
+---
+## How To Resize The Image
+Resizing an image is simple. When you load a picture into AutoDrawer, its width and height dimensions are listed at the bottom.
+To change width and/or height, just change their values which represent the number of pixels in that dimension.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtoresize.gif|alt=octocat]]
+
+---
+## How To Draw
+After you finish tweaking the settings, you'll want to process the image before drawing. This converts the image into a black and white array of pixels and prepares it for drawing.  
+Every time you process the image, it will refresh the image preview in the program. 
+Now go ahead and click the start button to bring up a new image preview window that roughly shows how big the drawing is going to be. This window will follow your mouse cursor because you can determine where the image is drawn.  
+To draw, press SHIFT and to cancel or halt drawing, press ALT. Instructions are also listed at the top of the preview window.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtodraw.gif|alt=octocat]]
