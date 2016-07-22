@@ -52,7 +52,7 @@ In the example, a 200 setting tells AutoDrawer that if a pixel's RGBA alpha valu
 ## Drawing Patterns
 The AutoDrawer draws by scanning each pixel and drawing areas around it following a path set by a sequence of eight integers.
 
-**The picture below is the visual representation of the drawing areas labeled by integers 1-8**
+**The picture below is a visual representation of the drawing areas labeled by integers 1-8**
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/pathguide.jpg|alt=octocat]]
 
@@ -71,3 +71,9 @@ The AutoDrawer comes with three presets of drawing patterns each listing their o
 **Here is a demonstration of the diagonal drawing pattern**
 
 [[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathdiagonal.gif|alt=octocat]]
+
+To set a custom path, first click the custom button to open up a tool window.  
+It has an input field for you to enter a sequence of eight integers and a diagram just like the one above to aid you in creating your custom path.
+Once done, just click enter and your custom path will be set until changed again.
+
+[[https://github.com/rainzhao2000/autodrawer/blob/master/Documentation/howtopathcustom.gif|alt=octocat]]
