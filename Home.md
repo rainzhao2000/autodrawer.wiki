@@ -20,7 +20,7 @@ Click the clear button to clear the current image. (note it sets the image to nu
 
 ---
 ## The Interval Setting
-Your input in the textbox must be an integer, otherwise the interval will be set to 0!  
+Your input in the textbox must be an integer, otherwise the interval will be set to 0.  
 Each interval unit should theoretically be 100 nanoseconds though that is not realistic since background processes and processing speed add delay to the interval.  
 It is important to realize that the shorter the interval, the faster it draws but at the cost of some quality and accuracy. The longer the interval, the slower it draws but with greater quality and accuracy. 1000 (100,000 nanoseconds) is the default recommended interval setting for a balance between speed and quality, though you should tweak it to your liking.
 
